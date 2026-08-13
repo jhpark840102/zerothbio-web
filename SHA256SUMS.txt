@@ -1,0 +1,13 @@
+51bc9658d75a135fa3844e3353f27f7ed178cee8802e21d5d6fc6db61e6e773f  ./.gitignore
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./.nojekyll
+a9a2494f2122cf43ca2502f16c95d82204abf36d34a18dd48017b9b1d976177c  ./CNAME.example
+a264a82c34cd0e5c943052d540238a51c80aa6146d667029e34d3674dea155de  ./README.md
+647f2aea3312060c5ab90023d58e61faae93fbdbfe9f785854e51703ac7ff66d  ./VERSION.txt
+95aaad0f36c04bcd280fff110396308f1dbd3a29d94001f6104f06511f131a45  ./assets/propel-closed-loop-protein-engineering-system.png
+1e6b86ed0032e9bcc9bea699067e0e615f1ce4702182e98008efa446f676d2de  ./assets/propel-closed-loop-protein-engineering-system.webp
+cab20c2d6c0b7dfc0879ed692c66cd1640308cb3507ce93c7bb76e8eab15788e  ./assets/zerothbio-logo-horizontal.png
+440d0966fb81bddc7d0fda709bf2d4888ee7bc9263869a14bc6291097ba0fd17  ./index.html
+ff669ca79d1086000bfd4e758adb4664693cdf066031b7b349d082ffe6a1c453  ./robots.txt
+2f772fb6cc5bf593bbc284f83f2af0b63567f28c393eef9e1f3ad61f934eaae3  ./script.js
+5ac55e41fec86d38137a6105e7710f649358afb1d7d986afdbf03fcf11f15844  ./sitemap.xml
+72c46ebfcd1f62faf51b29e95c59334fa0dbf27fc0f823799fc2d97f5756a01e  ./styles.css
